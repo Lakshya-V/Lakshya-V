@@ -1,104 +1,65 @@
-<div align="center">
-
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero/hero-static.svg" />
-  <img src="assets/hero/hero.gif" width="100%" alt="Lakshya Vats. I build systems that see, move &amp; act. A wireframe cube turns slowly inside a translucent sphere, circled by an orbital ring, with a small tetrahedron floating beside it." />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero/hero-static.png" />
+  <img src="assets/hero/hero.gif" width="100%" alt="01 — Entrance. Lakshya Vats: I build systems that see, move &amp; act. Computer Vision, Robotics, Agentic AI. Vellore, India. A generative installation turns beside the name: two counter-rotating petal mandalas, interlocking square frames opening into a star, a portal of nested gradient arches holding a floating glass sphere, and lit spheres on tilted orbits." />
 </picture>
 
-**Computer Vision · Robotics · Agentic AI**
-
-<sub>Vellore, India &nbsp;·&nbsp; <a href="https://github.com/Lakshya-V">@Lakshya-V</a></sub>
-
-</div>
+<p align="center"><sub>Computer Vision &nbsp;·&nbsp; Robotics &nbsp;·&nbsp; Agentic AI &nbsp;·&nbsp; Vellore, India &nbsp;·&nbsp; <a href="https://github.com/Lakshya-V">@Lakshya-V</a></sub></p>
 
 <br/>
 
-<img src="assets/rooms/room-1.svg" width="320" alt="Room I" />
+<img src="assets/panels/person.svg" width="100%" alt="02 — The Person: Where AI meets the physical world." />
 
-## The Curator
+**B.Tech CSE @ VIT Vellore**, Class of 2029. I work where AI meets the physical world: perception, robots that act on it, and agents that get things done.
 
-**B.Tech CSE @ VIT Vellore**, Class of 2029.
+- **Junior Core, AI/ML** · roboVITics, the Official Robotics Club of VIT
+- **Junior Core, AI/ML** · TAM-VIT
+- **CS Division** · Team AVATAR: humanoid robots, ROS 2 and core code
 
-I work where AI meets the physical world: perception, robots that act on it, and agents that get things done.
-
-| Role | Where |
-| :-- | :-- |
-| Junior Core, AI/ML | **roboVITics**, the Official Robotics Club of VIT |
-| Junior Core, AI/ML | **TAM-VIT** |
-| CS Division | **Team AVATAR**: humanoid robots, ROS 2 and core code |
-
-**Currently building**
-- [**Jigen**](https://github.com/Lakshya-V/Jigen) ★ &nbsp;perception + spatial memory
-- [**BolPe**](https://github.com/Lakshya-V/BolPe) &nbsp;voice-first shop ledger
+**Currently building** &nbsp; [Jigen](https://github.com/Lakshya-V/Jigen) ★ perception + spatial memory &nbsp;·&nbsp; [BolPe](https://github.com/Lakshya-V/BolPe) voice-first shop ledger
 
 <br/>
 
-<img src="assets/rooms/room-2.svg" width="320" alt="Room II" />
+<img src="assets/panels/experiments.svg" width="100%" alt="03 — Selected Experiments" />
 
-## Current Exhibitions
+<a href="https://github.com/Lakshya-V/Jigen"><img src="assets/exhibits/jigen.svg" width="100%" alt="Exhibit 01 — Jigen, building. Objects on a glowing perspective floor, lit by two camera beams, each with an uncertainty halo and a trail, lifted into a floating graph of memory nodes." /></a>
 
-<a href="https://github.com/Lakshya-V/Jigen"><img src="assets/exhibits/jigen.svg" width="100%" alt="Exhibit 01, Jigen: objects on a floor grid watched by two cameras, each with an uncertainty halo, lifted into a floating memory graph." /></a>
-
-### 01 &nbsp;·&nbsp; [Jigen](https://github.com/Lakshya-V/Jigen)
-
-<sub>STATUS — BUILDING</sub>
-
+### 01 &nbsp;[Jigen](https://github.com/Lakshya-V/Jigen)
 **Perception with memory.** Tracks objects across camera and video feeds and keeps an uncertainty-aware spatial memory you can query in plain language.
-
-<sub>Computer Vision · Object Tracking · Spatial Memory · NL Queries</sub>
+<br/><sub>BUILDING &nbsp;·&nbsp; Computer Vision · Object Tracking · Spatial Memory · NL Queries</sub>
 
 <br/>
 
-<a href="https://github.com/Lakshya-V/BolPe"><img src="assets/exhibits/bolpe.svg" width="100%" alt="Exhibit 02, BolPe: a voice ripples into a spoken waveform that settles into the rows of a shop ledger, with one entry sending a message onward." /></a>
+<p>
+<a href="https://github.com/Lakshya-V/BolPe"><img src="assets/exhibits/bolpe.svg" width="58.5%" alt="Exhibit 02 — BolPe, building. A voice ripples out in coloured bands, becomes a waveform and settles into the rows of a ledger card that sends a message onward." /></a>
+<a href="https://github.com/Lakshya-V/Trace-Mark"><img src="assets/exhibits/trace-mark.svg" width="39%" alt="Exhibit 03 — Trace-Mark, completed. A printed page whose word gaps carry hidden bits, revealed under a glass loupe, beside codewords with parity symbols." /></a>
+</p>
 
-### 02 &nbsp;·&nbsp; [BolPe](https://github.com/Lakshya-V/BolPe)
-
-<sub>STATUS — BUILDING</sub>
-
+### 02 &nbsp;[BolPe](https://github.com/Lakshya-V/BolPe)
 **Voice-first ledger for kirana stores.** Speak a sale in Hindi, Hinglish, English or Tamil; BolPe records credit and stock and follows up with customers on WhatsApp.
+<br/><sub>BUILDING &nbsp;·&nbsp; React · Vite PWA · FastAPI · SQLite</sub>
 
-<sub>React · Vite PWA · FastAPI · SQLite</sub>
-
-<br/>
-
-<a href="https://github.com/Lakshya-V/Trace-Mark"><img src="assets/exhibits/trace-mark.svg" width="100%" alt="Exhibit 03, Trace-Mark: a printed page whose word gaps hide bits, revealed under a loupe, photographed by a phone and decoded into codewords with parity." /></a>
-
-### 03 &nbsp;·&nbsp; [Trace-Mark](https://github.com/Lakshya-V/Trace-Mark)
-
-<sub>STATUS — COMPLETED</sub>
-
+### 03 &nbsp;[Trace-Mark](https://github.com/Lakshya-V/Trace-Mark)
 **Invisible provenance for print.** Hides metadata in a PDF's word spacing; a PyTorch decoder with Reed-Solomon ECC recovers it from a phone photo of the page.
-
-<sub>PyTorch · OpenCV · Reed-Solomon ECC · Python</sub>
-
-<br/>
-
-<img src="assets/rooms/room-3.svg" width="320" alt="Room III" />
-
-## The Workshop
-
-<table>
-  <tr><td><b>Languages</b></td><td>Python · C / C++ · JavaScript · SQL</td></tr>
-  <tr><td><b>AI &amp; Vision</b></td><td>PyTorch · OpenCV · MediaPipe · NumPy · Pandas</td></tr>
-  <tr><td><b>Backend &amp; Web</b></td><td>FastAPI · Django · React · SQLite · MySQL · Supabase</td></tr>
-  <tr><td><b>Robotics</b></td><td>ROS 2 · Gazebo · Webots · ESP32 · Arduino · Fusion 360</td></tr>
-  <tr><td><b>Tools</b></td><td>Git · Linux · Docker</td></tr>
-  <tr><td><b>Exploring</b></td><td>Agentic AI</td></tr>
-</table>
+<br/><sub>COMPLETED &nbsp;·&nbsp; PyTorch · OpenCV · Reed-Solomon ECC · Python</sub>
 
 <br/>
 
-<img src="assets/rooms/room-4.svg" width="320" alt="Room IV" />
+<img src="assets/panels/workshop.svg" width="100%" alt="04 — The Workshop" />
 
-## Beyond Code
-
-**Team AVATAR**: CS division of VIT's humanoid robotics team; working on ROS 2 and the robots' core code.
+<img src="assets/workshop/languages.svg" width="18" alt="" /> &nbsp;**Languages** &nbsp; Python · C / C++ · JavaScript · SQL<br/>
+<img src="assets/workshop/ai-vision.svg" width="18" alt="" /> &nbsp;**AI & Vision** &nbsp; PyTorch · OpenCV · MediaPipe · NumPy · Pandas<br/>
+<img src="assets/workshop/backend.svg" width="18" alt="" /> &nbsp;**Backend & Web** &nbsp; FastAPI · Django · React · SQLite · MySQL · Supabase<br/>
+<img src="assets/workshop/robotics.svg" width="18" alt="" /> &nbsp;**Robotics** &nbsp; ROS 2 · Gazebo · Webots · ESP32 · Arduino · Fusion 360<br/>
+<img src="assets/workshop/tools.svg" width="18" alt="" /> &nbsp;**Tools** &nbsp; Git · Linux · Docker<br/>
+<img src="assets/workshop/exploring.svg" width="18" alt="" /> &nbsp;**Exploring** &nbsp; Agentic AI
 
 <br/>
 
-<img src="assets/rooms/room-5.svg" width="320" alt="Room V" />
+<img src="assets/panels/field-notes.svg" width="100%" alt="05 — Field Notes: Beyond Code" />
 
-## Archive
+**Team AVATAR** · CS division of VIT's humanoid robotics team; working on ROS 2 and the robots' core code.
+
+<sub>CONTRIBUTION ACTIVITY</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lakshya-V/Lakshya-V/output/snake-dark.svg" />
@@ -108,20 +69,10 @@ I work where AI meets the physical world: perception, robots that act on it, and
 
 <br/>
 
-<img src="assets/rooms/room-6.svg" width="320" alt="Room VI" />
+<img src="assets/panels/exit.svg" width="100%" alt="06 — Exit. Thanks for stopping by. Let's build something that moves." />
 
-## Exit
-
-<div align="center">
-
-<a href="mailto:lakshyavats11@gmail.com"><img src="assets/connect/mail.svg" width="200" alt="Mail" /></a>
-<a href="https://www.linkedin.com/in/lakshya-v/"><img src="assets/connect/linkedin.svg" width="200" alt="LinkedIn" /></a>
-<a href="https://github.com/Lakshya-V?tab=repositories"><img src="assets/connect/repositories.svg" width="200" alt="All repositories" /></a>
-
-<br/><br/>
-
-<img src="assets/decorative/exit.svg" width="180" alt="" />
-
-<sub><i>Thanks for stopping by. Let's build something that moves.</i></sub>
-
-</div>
+<p align="center">
+<a href="mailto:lakshyavats11@gmail.com"><img src="assets/connect/mail.svg" width="210" alt="Mail" /></a>
+<a href="https://www.linkedin.com/in/lakshya-v/"><img src="assets/connect/linkedin.svg" width="210" alt="LinkedIn" /></a>
+<a href="https://github.com/Lakshya-V?tab=repositories"><img src="assets/connect/repositories.svg" width="210" alt="All repositories" /></a>
+</p>

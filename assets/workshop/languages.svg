@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" aria-labelledby="t d">
+<title id="t">Languages</title>
+<desc id="d">Workshop category glyph</desc>
+<defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2E5CFF"/><stop offset="1" stop-color="#7C4DF2"/></linearGradient><clipPath id="frame"><rect width="24" height="24"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<path d="M12,2 L22,20 H2 Z" fill="url(#g1)"/>
+<path d="M12,9 L16.5,17 H7.5 Z" fill="#FFB238"/>
+</g>
+</svg>

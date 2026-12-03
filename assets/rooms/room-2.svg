@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="40" viewBox="0 0 320 40" role="img" aria-label="Room II"><title>Room II</title>
-<g stroke-linecap="round" stroke-linejoin="round">
-<circle cx="18" cy="20" r="8" fill="none" stroke="#65C6CF" stroke-opacity="1" stroke-width="1.3"/>
-<ellipse cx="18" cy="20" rx="14" ry="4.5" fill="none" stroke="#6D91D8" stroke-width="1.2" transform="rotate(-14 18 20)"/>
-<circle cx="30.5" cy="15.5" r="2.3" fill="#D9A477" fill-opacity="1"/>
-</g>
-<text x="46" y="24.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="3.5" fill="#A5ABB5">ROOM II</text>
-<line x1="150" y1="20" x2="316" y2="20" stroke="#A5ABB5" stroke-opacity="0.35" stroke-width="1"/>
-</svg>
